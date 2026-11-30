@@ -71,7 +71,7 @@ const projects = [
       <section class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16 mt-12">
 
       <article
-        v-for="(project, index) in projects"
+        v-for="(project) in projects"
         :key="project.title"
         class="flex flex-col gap-5"
       >

@@ -107,7 +107,7 @@ const projects = [
         <img
           :src="project.image"
           :alt="project.title"
-          class="w-full aspect-[3/4] object-cover"
+          class="w-full aspect-3/4 object-cover"
         />
 
         <div class="space-y-2">

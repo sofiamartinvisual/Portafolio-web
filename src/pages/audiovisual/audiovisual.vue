@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import verticalCarousel from '@/components/portfolio/verticalcarousel.vue'
 import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
 
 // Proyectos de experimentación y nuevos lenguajes

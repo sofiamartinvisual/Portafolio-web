@@ -1,6 +1,8 @@
 
 <script setup lang="ts">
 import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
+import { Video, Camera, BriefcaseBusiness, Mail, ArrowUpRight} from '@lucide/vue'
+
 </script>
 
 <template>
@@ -53,7 +55,11 @@ import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
           rel="noopener noreferrer"
           class="border border-white/40 px-7 py-4 text-xs tracking-[0.2em] hover:bg-white hover:text-black transition-colors text-center"
         >
-          VER PROYECTOS ↗
+          <span class="flex items-center justify-center gap-3">
+          <Video :size="18" />
+          VER PROYECTOS
+          <ArrowUpRight :size="16" />
+        </span>
         </a>
 
       </div>
@@ -63,6 +69,8 @@ import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
     <div class="border-t border-white/20"></div>
 
     <!-- OTROS ENLACES -->
+
+<!-- OTROS ENLACES -->
 <section class="py-12 md:py-16">
 
   <p class="text-xs tracking-[0.3em] text-white/40 mb-8">
@@ -71,21 +79,6 @@ import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
 
   <div class="flex flex-col">
 
-    <!-- YOUTUBE -->
-    <a
-      href="https://youtube.com/playlist?list=PLR7oEVwOJBVWAlZAWPAbDCMBBIF8SLHR7"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="flex justify-between items-center py-6 border-b border-white/20 group"
-    >
-      <span class="text-sm tracking-widest group-hover:text-white/60 transition-colors">
-        YOUTUBE
-      </span>
-      <span class="text-xs text-white/40 group-hover:text-white transition-colors">
-        VER PROYECTOS ↗
-      </span>
-    </a>
-
     <!-- LINKEDIN -->
     <a
       href="https://www.linkedin.com/in/sofia-martin-050503354/"
@@ -93,11 +86,14 @@ import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
       rel="noopener noreferrer"
       class="flex justify-between items-center py-6 border-b border-white/20 group"
     >
-      <span class="text-sm tracking-widest group-hover:text-white/60 transition-colors">
+      <span class="flex items-center gap-4 text-sm tracking-widest group-hover:text-white/60 transition-colors">
+        <BriefcaseBusiness :size="19" />
         LINKEDIN
       </span>
-      <span class="text-xs text-white/40 group-hover:text-white transition-colors">
-        PERFIL PROFESIONAL ↗
+
+      <span class="flex items-center gap-2 text-xs text-white/40 group-hover:text-white transition-colors">
+        PERFIL PROFESIONAL
+        <ArrowUpRight :size="16" />
       </span>
     </a>
 
@@ -108,17 +104,36 @@ import PortfolioNav from '@/components/portfolio/PortfolioNav.vue'
       rel="noopener noreferrer"
       class="flex justify-between items-center py-6 border-b border-white/20 group"
     >
-      <span class="text-sm tracking-widest group-hover:text-white/60 transition-colors">
+      <span class="flex items-center gap-4 text-sm tracking-widest group-hover:text-white/60 transition-colors">
+        <Camera :size="19" />
         INSTAGRAM
       </span>
-      <span class="text-xs text-white/40 group-hover:text-white transition-colors">
-        @REMANESCENCIAS.RAW ↗
+
+      <span class="flex items-center gap-2 text-xs text-white/40 group-hover:text-white transition-colors">
+        @REMANESCENCIAS.RAW
+        <ArrowUpRight :size="16" />
+      </span>
+    </a>
+
+    <!-- EMAIL -->
+    <a
+      href="mailto:sofiamartin.visual@gmail.com"
+      class="flex justify-between items-center py-6 border-b border-white/20 group"
+    >
+      <span class="flex items-center gap-4 text-sm tracking-widest group-hover:text-white/60 transition-colors">
+        <Mail :size="19" />
+        EMAIL
+      </span>
+
+      <span class="flex items-center gap-2 text-xs text-white/40 group-hover:text-white transition-colors">
+        SOFIAMARTIN.VISUAL@GMAIL.COM
+        <ArrowUpRight :size="16" />
       </span>
     </a>
 
   </div>
-
 </section>
+
 
     <footer class="pt-8 pb-4 text-xs tracking-widest text-white/30">
       SOFÍA MARTÍN · PORTFOLIO
