@@ -177,47 +177,76 @@ const experience = [
     </div>
   </div>
 
-  <!-- Columna derecha: Proyectos -->
-  <div class="space-y-16">
+ 
+<!-- Columna derecha: Categorías audiovisuales -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-    <!-- 01. Experimentación y nuevos lenguajes -->
-    <div>
-      <div class="mb-8">
-        <h2 class="text-sm tracking-[0.3em] mb-4">
-          01 / EXPERIMENTACIÓN Y NUEVOS LENGUAJES
-        </h2>
-
-        <p class="max-w-2xl text-sm leading-7 text-white/60">
-          Una selección de proyectos que exploran distintas posibilidades
-          del lenguaje audiovisual, desde técnicas de animación como el stop
-          motion y la pixilación hasta propuestas experimentales y piezas
-          vinculadas al entorno digital y los videojuegos.
-        </p>
-      </div>
-
-      <VerticalCarousel :projects="experimentalProjects" />
+  <!-- 01. Experimentación -->
+  <RouterLink
+    to="/audiovisual/experimentacion"
+    class="group border border-white/20 hover:border-white/60 transition-colors"
+  >
+    <div class="overflow-hidden">
+      <img
+        :src="experimentalProjects[0].image"
+        alt="Experimentación audiovisual"
+        class="w-full aspect-video object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+      />
     </div>
 
-    <div class="border-t border-white/20"></div>
+    <div class="p-5">
+      <p class="text-xs tracking-[0.3em] text-white/40 mb-3">
+        01 / EXPERIMENTACIÓN
+      </p>
 
-    <!-- 02. Producción audiovisual -->
-    <div>
-      <div class="mb-8">
-        <h2 class="text-sm tracking-[0.3em] mb-4">
-          02 / PRODUCCIÓN AUDIOVISUAL
-        </h2>
+      <h2 class="text-lg font-light tracking-widest">
+        NUEVOS LENGUAJES
+      </h2>
 
-        <p class="max-w-2xl text-sm leading-7 text-white/60">
-          Proyectos desarrollados en contextos académicos y colaborativos,
-          centrados en la producción de piezas audiovisuales, la narración
-          cinematográfica, el montaje y la documentación de eventos.
-        </p>
-      </div>
+      <p class="text-sm text-white/60 leading-6 mt-3">
+        Stop motion, pixilación, vídeo 360º y otras exploraciones audiovisuales.
+      </p>
 
-      <VerticalCarousel :projects="productionProjects" />
+      <p class="text-xs tracking-widest mt-6 text-white/50 group-hover:text-white transition-colors">
+        EXPLORAR PROYECTOS ↗
+      </p>
+    </div>
+  </RouterLink>
+
+  <!-- 02. Producción -->
+  <RouterLink
+    to="/audiovisual/produccion"
+    class="group border border-white/20 hover:border-white/60 transition-colors"
+  >
+    <div class="overflow-hidden">
+      <img
+        :src="productionProjects[0].image"
+        alt="Producción audiovisual"
+        class="w-full aspect-video object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+      />
     </div>
 
-  </div>
+    <div class="p-5">
+      <p class="text-xs tracking-[0.3em] text-white/40 mb-3">
+        02 / PRODUCCIÓN
+      </p>
+
+      <h2 class="text-lg font-light tracking-widest">
+        PRODUCCIÓN AUDIOVISUAL
+      </h2>
+
+      <p class="text-sm text-white/60 leading-6 mt-3">
+        Cortometrajes, proyectos colaborativos, montaje y cobertura de eventos.
+      </p>
+
+      <p class="text-xs tracking-widest mt-6 text-white/50 group-hover:text-white transition-colors">
+        EXPLORAR PROYECTOS ↗
+      </p>
+    </div>
+  </RouterLink>
+
+</div>
+
 
 </section>
 
