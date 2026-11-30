@@ -9,6 +9,9 @@ interface Project {
   year: string
   technique: string
   image: string
+  description?: string
+  software?: string
+  status?: string
 }
 
 const props = defineProps<{
@@ -62,6 +65,17 @@ function handleWheel(event: WheelEvent) {
 <Transition name="project" mode="out-in">
   <div :key="currentIndex" class="w-full flex flex-col items-center gap-6">
 
+     <!-- Estado del proyecto -->
+        <p
+          v-if="projects[currentIndex].status"
+          class="w-full max-w-4xl text-center"
+        >
+        <p class="text-xl md:text-2xl font-semibold tracking-[0.2em] text-lime-400">
+          {{ projects[currentIndex].status }}
+        </p>
+
+      </p>
+    
     <!-- Imagen del proyecto -->
     <div class="w-full max-w-4xl">
       <img
@@ -81,6 +95,23 @@ function handleWheel(event: WheelEvent) {
         {{ projects[currentIndex].technique }} ·
         {{ projects[currentIndex].year }}
       </p>
+        <!-- Descripción -->
+        <p
+          v-if="projects[currentIndex].description"
+          class="max-w-2xl text-sm text-white/60 leading-relaxed mt-4"
+        >
+          {{ projects[currentIndex].description }}
+        </p>
+
+        <!-- Software -->
+        <p
+          v-if="projects[currentIndex].software"
+          class="text-xs tracking-widest text-white/40 mt-3"
+        >
+          SOFTWARE: {{ projects[currentIndex].software }}
+        </p>
+
+       
     </div>
 
   </div>
