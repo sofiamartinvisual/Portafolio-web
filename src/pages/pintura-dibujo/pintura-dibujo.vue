@@ -8,7 +8,7 @@ const projects = [
     technique: 'Puntillismo con estilógrafo sobre papel',
     dimensions: '21 × 29,7 cm',
     description: 'Dibujo realizado mediante puntillismo.',
-    image: '/imagines/pintura-dibujo/rana.jpg'
+    image: '/imagines/pintura-dibujo/Rana.jpg'
   },
   {
     title: 'Bodegones en blanco y negro',
@@ -27,12 +27,20 @@ const projects = [
     image: '/imagines/pintura-dibujo/pegatina.jpg'
   },
   {
-    title: 'Poses',
+    title: 'Pose 1',
     year: '2024',
     technique: 'Carboncillo sobre papel kraft',
     dimensions: '59,4 × 84,1 cm (A1)',
     description: 'Serie de 2 dibujos. Modelado al natural mediante una escala de 7 tonos.',
-    image: '/imagines/pintura-dibujo/poses.jpg'
+    image: '/imagines/pintura-dibujo/pose 1.jpg'
+  },
+  {
+    title: 'Pose 2',
+    year: '2024',
+    technique: 'Carboncillo sobre papel kraft',
+    dimensions: '59,4 × 84,1 cm (A1)',
+    description: 'Serie de 2 dibujos. Modelado al natural mediante una escala de 7 tonos.',
+    image: '/imagines/pintura-dibujo/pose 2.jpg'
   },
   {
     title: 'Protecciones',
@@ -50,16 +58,9 @@ const projects = [
     description: 'Modelado al natural.',
     image: '/imagines/pintura-dibujo/nazareno.jpg'
   },
+
   {
-    title: 'Paisajes',
-    year: '2026',
-    technique: 'Nogalina sobre papel',
-    dimensions: '21 × 29,7 cm (A4)',
-    description: 'Serie de 2 dibujos.',
-    image: '/imagines/pintura-dibujo/paisajes.jpg'
-  },
-  {
-    title: 'Cuadros negros de Goya',
+    title: 'Cuadro negro',
     year: '2026',
     technique: 'Óleo sobre cartón, en dos colores',
     dimensions: '100 × 81 cm',
@@ -73,7 +74,25 @@ const projects = [
     dimensions: '29,7 × 42 cm (A3)',
     description: 'Retrato.',
     image: '/imagines/pintura-dibujo/abuela.jpg'
-  }
+  },
+   {
+    title: 'Paisaje 1',
+    year: '2026',
+    technique: 'Nogalina sobre papel',
+    dimensions: '21 × 29,7 cm (A4)',
+    description: 'Serie de 2 dibujos.',
+    image: '/imagines/pintura-dibujo/paisaje 1.jpg',
+    horizontal: 'true'
+  },
+  {
+    title: 'Paisaje 2',
+    year: '2026',
+    technique: 'Nogalina sobre papel',
+    dimensions: '21 × 29,7 cm (A4)',
+    description: 'Serie de 2 dibujos.',
+    image: '/imagines/pintura-dibujo/paisaje 2.jpg',
+    horizontal: 'true'
+  },
 ]
 </script>
 <template>
@@ -102,12 +121,19 @@ const projects = [
       <article
         v-for="(project, index) in projects"
         :key="index"
-        class="flex flex-col gap-4"
+       :class="[
+  'flex flex-col gap-4',
+  project.horizontal ? 'lg:col-span-2' : '',
+]"
       >
         <img
           :src="project.image"
           :alt="project.title"
-          class="w-full aspect-3/4 object-cover"
+          :class="[
+  'w-full object-contain',
+ project.horizontal ? 'w-full' : '',
+  project.horizontal ? 'aspect-video' : 'aspect-3/4'
+]"
         />
 
         <div class="space-y-2">

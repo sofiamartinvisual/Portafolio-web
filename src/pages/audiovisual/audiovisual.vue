@@ -187,10 +187,10 @@ const experience = [
   >
     <div class="overflow-hidden">
       <img
-        :src="experimentalProjects[0].image"
-        alt="Experimentación audiovisual"
-        class="w-full aspect-video object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
-      />
+      src="/imagines/audiovisuales/experimentacion.jpg"
+      alt="Experimentación audiovisual"
+      class="w-full aspect-video object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+    />
     </div>
 
     <div class="p-5">
@@ -219,7 +219,7 @@ const experience = [
   >
     <div class="overflow-hidden">
       <img
-        :src="productionProjects[0].image"
+        src="/imagines/audiovisuales/produccion.jpg"
         alt="Producción audiovisual"
         class="w-full aspect-video object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
       />
