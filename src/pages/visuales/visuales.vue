@@ -10,7 +10,7 @@ const projects = [
     title: 'La memoria del sonido',
     year: '2025',
     technique: 'Técnica mixta',
-    image: '/images/proyecto-prueba.jpg',
+    image: '/imagines/visuales/proyecto-prueba.jpg',
     description: 'El proecto explora la ralación entre música, memoria y sensorialidad  A partir de la reinterpretación de Soldadito español de Judeline, incluida en La bola negra, propone una reflexión sobre el sonido como vehículo de memoria histórica y su capacidad para resignificar los relatos del pasado.',
     software: 'TouchDesigner',
     status: 'En desarrollo'

@@ -70,7 +70,11 @@ const sculptureProjects = [
     images: [
       '/imagines/escultura/modular-01.jpg',
       '/imagines/escultura/modular-02.jpg',
-      '/imagines/escultura/modular-03.jpg'
+      '/imagines/escultura/modular-03.jpg',
+      
+      '/imagines/escultura/modular-05.jpg',
+      '/imagines/escultura/modular-06.jpg',
+      '/imagines/escultura/modular-07.jpg',
     ]
   },
   {
@@ -81,7 +85,9 @@ const sculptureProjects = [
     images: [
       '/imagines/escultura/metal-01.jpg',
       '/imagines/escultura/metal-02.jpg',
-      '/imagines/escultura/metal-03.jpg'
+      '/imagines/escultura/metal-03.jpg',
+      '/imagines/escultura/metal-04.jpg',
+      '/imagines/escultura/metal-05.jpg',
     ]
   },
   {
@@ -92,7 +98,9 @@ const sculptureProjects = [
     images: [
       '/imagines/escultura/metal-segunda-01.jpg',
       '/imagines/escultura/metal-segunda-02.jpg',
-      '/imagines/escultura/metal-segunda-03.jpg'
+      '/imagines/escultura/metal-segunda-03.jpg',
+      '/imagines/escultura/metal-segunda-04.jpg',
+      '/imagines/escultura/metal-segunda-05.jpg',
     ]
   },
   {
@@ -103,7 +111,17 @@ const sculptureProjects = [
     images: [
       '/imagines/escultura/resinas-01.jpg',
       '/imagines/escultura/resinas-02.jpg',
-      '/imagines/escultura/resinas-03.jpg'
+      '/imagines/escultura/resinas-03.jpg',
+      '/imagines/escultura/resinas-04.jpg',
+      '/imagines/escultura/resinas-05.jpg',
+      '/imagines/escultura/resinas-06.jpg',
+      '/imagines/escultura/resinas-07.jpg',
+      '/imagines/escultura/resinas-08.jpg',
+      '/imagines/escultura/resinas-09.jpg',
+      '/imagines/escultura/resinas-10.jpg',
+      '/imagines/escultura/resinas-11.jpg',
+      '/imagines/escultura/resinas-12.jpg',
+      '/imagines/escultura/resinas-13.jpg',
     ]
   }
 ]
@@ -119,7 +137,13 @@ const scenographyProjects = [
     images: [
       '/imagines/escultura/escenografia/yerma-01.jpg',
       '/imagines/escultura/escenografia/yerma-02.jpg',
-      '/imagines/escultura/escenografia/yerma-03.jpg'
+      '/imagines/escultura/escenografia/yerma-03.jpg',
+      '/imagines/escultura/escenografia/yerma-04.jpg',
+      '/imagines/escultura/escenografia/yerma-05.jpg',
+      '/imagines/escultura/escenografia/yerma-06.jpg',
+      '/imagines/escultura/escenografia/yerma-07.jpg',
+      '/imagines/escultura/escenografia/yerma-08.jpg',
+      '/imagines/escultura/escenografia/yerma-09.jpg',
     ]
   }
 ]
